@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<title>INSTEAD LAB | 축의대 대행</title>
+<meta name="description" content="대표부부가 직접 운영하는 프리미엄 축의대 대행, INSTEAD LAB. 경북 전 지역 출장비 무료 · 2인 1조 분리 운영 · 1인 1캠 라이브 생중계 기본 포함.">
+<style>
+  :root{
+    --white:#FFFFFF;
+    --sky:#F4F9FF;
+    --sky2:#EAF3FC;
+    --navy:#08243C;
+    --text:#1B3650;
+    --muted:#526D86;
+    --blue:#0A5FBF;
+    --blue2:#0A6BC4;
+    --line:#D6E5F5;
+    --deep:#07284A;
+    --yellow:#FFE58A;
+    --font-sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;
+    --font-serif:'Bodoni Moda','Playfair Display',Didot,'Times New Roman',serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{
+    scroll-behavior:smooth;
+    color-scheme:light;
+    -webkit-text-size-adjust:100%;
+    text-size-adjust:100%;
+  }
+  html,body{margin:0;padding:0;overflow-x:hidden}
+  body{
+    background:var(--white);
+    color:var(--text);
+    font-family:var(--font-sans);
+    font-size:16px;
+    line-height:1.6;
+    letter-spacing:-0.01em;
+    word-break:keep-all;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+  }
+  h1,h2,h3,p,ul,ol{margin:0}
+  ul,ol{padding:0;list-style:none}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;padding:0}
+  svg{display:block}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:6px}
+  .sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+  .nw{white-space:nowrap}
+
+  .wrap{width:100%;max-width:1164px;margin:0 auto;padding:0 22px}
+
+  /* ============ HEADER ============ */
+  .topbar{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.93);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(214,229,245,.9);
+    padding-top:env(safe-area-inset-top);
+  }
+  .topbar-in{height:62px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+  .brand{
+    display:inline-flex;align-items:center;gap:9px;
+    font-family:var(--font-serif);font-size:19px;font-weight:600;
+    letter-spacing:.14em;color:var(--navy);line-height:1;white-space:nowrap;
+  }
+  .brand .mark{width:8px;height:8px;background:var(--blue);border-radius:1.5px;transform:rotate(45deg);flex:none}
+  .nav{display:none;align-items:center;gap:26px}
+  .nav a{font-size:14px;font-weight:600;color:var(--text);padding:10px 0;transition:color .15s ease}
+  .nav a:hover{color:var(--blue)}
+  .top-cta{
+    display:inline-flex;align-items:center;gap:7px;
+    height:42px;padding:0 15px;border-radius:999px;
+    background:var(--blue);color:#fff;font-size:13.5px;font-weight:700;white-space:nowrap;
+    transition:background .15s ease;
+  }
+  .top-cta:hover{background:#084E9E}
+  .top-cta svg{width:16px;height:16px}
+  @media (min-width:900px){
+    .topbar-in{height:68px}
+    .nav{display:flex}
+    .brand{font-size:21px}
+    .top-cta{height:44px;padding:0 19px;font-size:14px}
+  }
+
+  /* ============ BUTTONS ============ */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:9px;
+    min-height:54px;padding:0 24px;border-radius:14px;
+    font-size:15.5px;font-weight:700;letter-spacing:-0.015em;white-space:nowrap;
+    transition:transform .15s ease,background .15s ease,border-color .15s ease,box-shadow .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn svg{width:19px;height:19px;flex:none}
+  .btn-primary{background:var(--blue);color:#fff;box-shadow:0 12px 26px -14px rgba(10,95,191,.75)}
+  .btn-primary:hover{background:#084E9E}
+  .btn-ghost{background:var(--white);color:var(--navy);border:1.5px solid var(--line)}
+  .btn-ghost:hover{border-color:#B4CFEA;background:var(--sky)}
+  .btn-light{background:#fff;color:var(--deep);box-shadow:0 14px 30px -16px rgba(0,0,0,.45)}
+  .btn-light:hover{background:var(--sky)}
+  .btn-light svg{color:var(--blue)}
+  .btn-outline{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.36)}
+  .btn-outline:hover{background:rgba(255,255,255,.08)}
+
+  /* ============ HERO ============ */
+  .hero{position:relative;overflow:hidden;background:var(--white);padding:clamp(34px,5.6vw,80px) 0 clamp(48px,6vw,92px)}
+  .hero-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+  .hero-bg .orb{position:absolute;right:-180px;top:-170px;width:620px;height:620px;border-radius:50%;background:var(--sky2)}
+  .hero-bg .grid{
+    position:absolute;inset:0;
+    background-image:linear-gradient(to right,rgba(10,95,191,.055) 1px,transparent 1px),linear-gradient(to bottom,rgba(10,95,191,.055) 1px,transparent 1px);
+    background-size:30px 30px;
+    -webkit-mask-image:radial-gradient(115% 95% at 58% 12%,#000 25%,transparent 80%);
+    mask-image:radial-gradient(115% 95% at 58% 12%,#000 25%,transparent 80%);
+  }
+  .hero .wrap{position:relative;z-index:1}
+  .hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+  @media (min-width:980px){.hero-grid{grid-template-columns:1.08fr .92fr;gap:56px}}
+
+  .hero-badge{
+    display:inline-flex;align-items:center;gap:8px;
+    padding:8px 14px;border-radius:999px;
+    background:var(--sky);border:1px solid var(--line);
+    color:var(--blue);font-size:12.5px;font-weight:700;line-height:1.35;
+  }
+  .hero-badge i{width:6px;height:6px;border-radius:50%;background:var(--blue);flex:none}
+  .hero h1{
+    margin-top:20px;
+    font-size:clamp(30px,8.1vw,58px);line-height:1.22;font-weight:800;letter-spacing:-0.04em;color:var(--navy);
+  }
+  .hero h1 .brandline{
+    display:inline-block;
+    font-family:var(--font-serif);font-weight:600;letter-spacing:.01em;
+    font-size:1.1em;line-height:.98;color:var(--blue);
+  }
+  .hero-sub{margin-top:20px;max-width:520px;font-size:clamp(15px,1.45vw,17px);line-height:1.78;color:var(--text)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+  .chip{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 13px;border-radius:999px;font-size:12.5px;white-space:nowrap}
+  .chip svg{width:15px;height:15px;flex:none}
+  .chip-main{background:var(--white);border:1.5px solid var(--blue);color:var(--blue);font-weight:800}
+  .chip-sub{background:var(--sky);border:1px solid var(--line);color:var(--muted);font-weight:600}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .hero-note{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:18px;font-size:12.5px;font-weight:600;color:var(--muted)}
+  .hero-note span{display:inline-flex;align-items:center;gap:5px}
+  .hero-note svg{width:14px;height:14px;color:var(--blue);flex:none}
+  @media (max-width:479px){.hero-actions .btn{flex:1 1 100%}}
+
+  /* hero ledger visual */
+  .hero-visual{position:relative;width:100%;max-width:450px;margin:0 auto;padding:16px 6px 30px}
+  .hv-orb{position:absolute;left:16px;right:-4px;top:26px;bottom:0;border-radius:30px;background:var(--sky2);transform:rotate(-2.6deg)}
+  .ledger{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:18px 18px 14px;box-shadow:0 34px 64px -36px rgba(8,36,60,.38)}
+  .ledger-top{display:flex;align-items:center;gap:8px;padding-bottom:13px;border-bottom:1px solid var(--line)}
+  .live{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:800;letter-spacing:.08em;color:var(--blue);background:var(--sky);border:1px solid var(--line);border-radius:999px;padding:4px 8px}
+  .live i{width:6px;height:6px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 3px rgba(10,95,191,.15)}
+  .ledger-title{font-size:14px;font-weight:800;color:var(--navy);letter-spacing:-0.02em}
+  .ledger-time{margin-left:auto;font-size:11.5px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+  .lrows{position:relative;height:240px;overflow:hidden;transition:opacity .34s ease}
+  .lrow{display:flex;justify-content:space-between;align-items:center;gap:10px;height:60px;padding:0;border-bottom:1px dashed var(--line);overflow:hidden;transition:height .46s cubic-bezier(.22,.8,.3,1),opacity .4s ease,transform .46s cubic-bezier(.22,.8,.3,1)}
+  .lrow:last-child{border-bottom:0}
+  .lrow.enter{height:0;opacity:0;transform:translateY(-10px)}
+  .ledger-sum{transition:opacity .34s ease}
+  .ledger.is-reset .lrows,.ledger.is-reset .ledger-sum{opacity:0}
+  .lname{font-size:12.5px;font-weight:700;color:var(--navy)}
+  .lsub{font-size:11px;font-weight:600;color:var(--muted);margin-top:2px}
+  .lsub b{color:var(--blue);font-weight:700}
+  .lamt{font-size:14.5px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .lamt small{font-size:10.5px;font-weight:700;margin-left:1px}
+  .ledger-sum{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+  .sum-cell{background:var(--sky);border-radius:12px;padding:9px 11px}
+  .sum-cell .k{font-size:10.5px;font-weight:700;color:var(--muted)}
+  .sum-cell .v{font-size:13.5px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums;margin-top:1px;white-space:nowrap}
+  .ledger-foot{display:flex;align-items:center;gap:6px;margin-top:11px;padding-top:11px;border-top:1px solid var(--line);font-size:11.5px;font-weight:700;color:var(--blue)}
+  .ledger-foot svg{width:15px;height:15px;flex:none}
+  .ledger-foot .lf-dot{width:6px;height:6px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 3px rgba(10,95,191,.15);flex:none;animation:lfPulse 2.4s ease-in-out infinite}
+  @keyframes lfPulse{0%,100%{box-shadow:0 0 0 3px rgba(10,95,191,.15)}50%{box-shadow:0 0 0 5px rgba(10,95,191,.05)}}
+  .float-chip{
+    position:absolute;display:inline-flex;align-items:center;gap:5px;
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:7px 10px;
+    font-size:11px;font-weight:700;color:var(--navy);white-space:nowrap;
+    box-shadow:0 16px 32px -20px rgba(8,36,60,.45);
+  }
+  .float-chip svg{width:14px;height:14px;color:var(--blue);flex:none}
+  .fc-a{top:2px;right:0}
+  .fc-b{bottom:2px;left:0}
+
+  /* ============ SECTION BASE ============ */
+  section{scroll-margin-top:76px}
+  .sec{padding:clamp(60px,7.6vw,94px) 0}
+  .sec-sky{background:var(--sky)}
+  .sec-sky2{background:var(--sky2)}
+  .sec-head{max-width:700px;margin:0 auto clamp(32px,4.6vw,48px);text-align:center}
+  .sec-head h2{font-size:clamp(25px,4.3vw,38px);line-height:1.26;font-weight:800;letter-spacing:-0.035em;color:var(--navy)}
+  .sec-head p{margin-top:12px;font-size:15px;line-height:1.72;color:var(--muted)}
+  @media (max-width:640px){.sec-head p br{display:none}}
+  .sec-head .head-pill{
+    display:inline-flex;align-items:center;gap:6px;margin-top:14px;
+    padding:6px 12px;border-radius:999px;background:var(--sky);border:1px solid var(--line);
+    font-size:12px;font-weight:700;color:var(--blue);white-space:nowrap;
+  }
+  .sec-sky .sec-head .head-pill,.sec-sky2 .sec-head .head-pill{background:#fff}
+
+  /* ============ TRUST ============ */
+  .trust-grid{display:grid;grid-template-columns:1fr;gap:12px}
+  .tcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 18px;display:flex;align-items:flex-start;gap:14px}
+  .tcard .ic{flex:none;width:26px;height:26px;color:var(--blue);margin-top:1px}
+  .tcard h3{font-size:15.5px;line-height:1.42;font-weight:800;letter-spacing:-0.025em;color:var(--navy)}
+  .tcard p{margin-top:6px;font-size:13.5px;line-height:1.68;color:var(--muted);font-weight:500}
+  @media (min-width:640px) and (max-width:980px){
+    .trust-grid{grid-template-columns:repeat(2,1fr);gap:14px}
+    .tcard:last-child{grid-column:span 2}
+  }
+  @media (min-width:981px){
+    .trust-grid{grid-template-columns:repeat(6,1fr);gap:16px}
+    .tcard{grid-column:span 2;flex-direction:column;gap:0;padding:26px 22px 24px;border-radius:22px}
+    .tcard:nth-child(4),.tcard:nth-child(5){grid-column:span 3}
+    .tcard .ic{width:28px;height:28px;margin:0 0 16px}
+    .tcard h3{font-size:16px}
+  }
+
+  /* ============ PRICING ============ */
+  .plans{display:grid;grid-template-columns:1fr;gap:16px}
+  @media (min-width:900px){.plans{grid-template-columns:repeat(3,1fr);gap:20px}}
+  .plan{position:relative;background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px 20px 20px;display:flex;flex-direction:column}
+  .plan.featured{border:2px solid var(--blue);box-shadow:0 30px 54px -34px rgba(10,95,191,.5)}
+  .plan-badge{
+    position:absolute;top:-12px;left:50%;transform:translateX(-50%);
+    background:var(--blue);color:#fff;font-size:11.5px;font-weight:800;
+    padding:5px 14px;border-radius:999px;white-space:nowrap;line-height:1.3;
+  }
+  .plan h3{font-size:21px;font-weight:800;letter-spacing:-0.03em;color:var(--navy);line-height:1.3}
+  .plan-desc{margin-top:3px;font-size:12.5px;font-weight:600;color:var(--muted);line-height:1.55}
+  .plan-note{display:flex;align-items:flex-start;gap:6px;margin-top:13px;padding:10px 11px;border-radius:11px;background:var(--sky);font-size:11.5px;font-weight:600;line-height:1.6;color:var(--text)}
+  .plan-note svg{flex:none;width:14px;height:14px;color:var(--blue);margin-top:2px}
+  .plan.featured .plan-note{background:#fff;border:1px solid var(--line)}
+  .plan-shared{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 8px;margin-top:14px;font-size:12.5px;font-weight:600;color:var(--muted);text-align:center;line-height:1.6}
+  .plan-shared b{color:var(--blue);font-weight:800}
+  .plan-price{margin-top:18px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+  .plan-normal{font-size:12.5px;font-weight:600;color:var(--muted)}
+  .plan-normal s{margin-left:4px;text-decoration-thickness:1px}
+  .plan-now{display:flex;align-items:baseline;gap:6px;margin-top:4px;flex-wrap:wrap}
+  .plan-now .tag{
+    align-self:center;font-size:11.5px;font-weight:800;color:var(--blue);
+    background:var(--sky);border:1px solid var(--line);border-radius:6px;padding:2px 6px;line-height:1.4;
+  }
+  .plan-now .num{font-size:clamp(32px,4vw,37px);font-weight:800;letter-spacing:-0.04em;color:var(--navy);line-height:1.12;font-variant-numeric:tabular-nums}
+  .plan-now .won{font-size:15px;font-weight:700;color:var(--navy)}
+  .plan-promo{
+    display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 8px;
+    margin-top:12px;padding:8px 11px;border-radius:11px;background:var(--sky2);border:1px solid var(--line);
+    font-size:11.5px;font-weight:700;color:var(--text);line-height:1.45;
+  }
+  .plan-promo b{font-size:13.5px;font-weight:800;color:var(--blue);font-variant-numeric:tabular-nums;white-space:nowrap}
+  .plan-feats{margin-top:16px;display:flex;flex-direction:column;gap:9px;flex:1}
+  .plan-feats li{display:flex;align-items:flex-start;gap:8px;font-size:13.5px;font-weight:600;line-height:1.5;color:var(--text)}
+  .plan-feats svg{flex:none;width:17px;height:17px;color:var(--blue);margin-top:2px}
+  .plan-feats li.plus{color:var(--blue);font-weight:700}
+  .plan-btn{
+    margin-top:20px;width:100%;min-height:50px;border-radius:13px;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    background:var(--sky);border:1px solid var(--line);color:var(--blue);font-size:14.5px;font-weight:700;
+    transition:background .15s ease,border-color .15s ease,transform .15s ease;
+  }
+  .plan-btn svg{width:16px;height:16px}
+  .plan-btn:hover{background:var(--sky2);border-color:#BBD6EF}
+  .plan-btn:active{transform:scale(.985)}
+  .plan.featured .plan-btn{background:var(--blue);border-color:var(--blue);color:#fff}
+  .plan.featured .plan-btn:hover{background:#084E9E}
+
+  .extra{
+    display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;
+    margin-top:18px;padding:16px 20px;background:#fff;border:1px solid var(--line);border-radius:18px;
+  }
+  .extra-title{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:800;color:var(--navy);white-space:nowrap}
+  .extra-title svg{width:17px;height:17px;color:var(--blue)}
+  .extra-items{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 24px;flex:1;min-width:0}
+  .exi{display:flex;flex-direction:column;gap:1px;min-width:0}
+  .exi-t{font-size:13px;font-weight:700;color:var(--text);white-space:nowrap}
+  .exi-t b{color:var(--blue);font-weight:800;margin-left:3px}
+  .exi-s{font-size:11px;font-weight:600;color:var(--muted);line-height:1.5}
+  .exi-s b{color:var(--blue);font-weight:700}
+  .extra-note{flex-basis:100%;font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.55}
+  .extra-note b{color:var(--blue);font-weight:700}
+  @media (max-width:639px){
+    .extra{flex-direction:column;align-items:flex-start;gap:12px}
+    .extra-items{flex-direction:column;align-items:flex-start;gap:10px}
+  }
+
+  /* ============ CALCULATOR ============ */
+  .calc-card{
+    background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;
+    display:grid;grid-template-columns:1fr;
+    box-shadow:0 36px 72px -46px rgba(8,36,60,.28);
+  }
+  @media (min-width:940px){.calc-card{grid-template-columns:1.08fr .92fr}}
+  .calc-controls{padding:clamp(20px,3.2vw,34px)}
+  .cfield + .cfield{margin-top:20px}
+  .cfield-label{display:flex;align-items:baseline;gap:7px;margin-bottom:8px;font-size:13px;font-weight:800;color:var(--navy)}
+  .cfield-label small{font-size:11.5px;font-weight:600;color:var(--muted)}
+
+  .seg{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:5px;border-radius:14px;background:var(--sky);border:1px solid var(--line)}
+  .seg button{
+    min-height:46px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+    font-size:14.5px;font-weight:700;color:var(--muted);transition:background .15s ease,color .15s ease,box-shadow .15s ease;
+  }
+  .seg button em{font-style:normal;font-size:11px;font-weight:800;color:var(--blue);background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 5px;line-height:1.4}
+  .seg button.on{background:#fff;color:var(--navy);box-shadow:0 4px 12px -6px rgba(8,36,60,.28)}
+  .seg button.on em{background:var(--sky2)}
+
+  .tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding-top:7px}
+  .tier{
+    position:relative;min-height:72px;border:1.5px solid var(--line);border-radius:14px;background:#fff;
+    padding:12px 4px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+    transition:border-color .15s ease,background .15s ease,box-shadow .15s ease;
+  }
+  .tier .tn{font-size:13px;font-weight:800;color:var(--navy);line-height:1.3;white-space:nowrap}
+  .tier .tp{font-size:11px;font-weight:700;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .tier .rec{
+    position:absolute;top:-10px;left:50%;transform:translateX(-50%);
+    background:var(--blue);color:#fff;font-size:9.5px;font-weight:800;border-radius:999px;padding:2px 7px;line-height:1.4;white-space:nowrap;
+  }
+  .tier.on{border-color:var(--blue);background:var(--sky);box-shadow:inset 0 0 0 1px var(--blue)}
+  .tier.on .tp{color:var(--blue)}
+
+  .opt-row{
+    position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;
+    min-height:56px;padding:10px 13px;border:1.5px solid var(--line);border-radius:14px;background:#fff;
+    cursor:pointer;transition:border-color .15s ease,background .15s ease;user-select:none;
+  }
+  .opt-row + .opt-row,.ref-row{margin-top:8px}
+  .opt-row .otext{flex:1;min-width:0}
+  .opt-row .ot{display:block;font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.4}
+  .opt-row .os{display:block;margin-top:2px;font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.4}
+  .opt-row .op{font-size:12.5px;font-weight:800;color:var(--blue);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .opt-row input{position:absolute;opacity:0;width:1px;height:1px}
+  .opt-row:has(input:checked){border-color:var(--blue);background:var(--sky)}
+  .sw{flex:none;width:46px;height:28px;border-radius:999px;background:#D7E5F4;position:relative;transition:background .18s ease}
+  .sw::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(8,36,60,.24);transition:transform .18s ease}
+  .opt-row input:checked ~ .sw{background:var(--blue)}
+  .opt-row input:checked ~ .sw::after{transform:translateX(18px)}
+  .opt-row input:focus-visible ~ .sw,.opt-row input:focus-visible ~ .cb{outline:2px solid var(--blue);outline-offset:2px}
+  .cb{flex:none;width:24px;height:24px;border-radius:8px;border:1.5px solid #B4CFEA;background:#fff;display:grid;place-items:center;transition:background .15s ease,border-color .15s ease}
+  .cb svg{width:14px;height:14px;color:#fff;opacity:0;transform:scale(.6);transition:opacity .15s ease,transform .15s ease}
+  .opt-row input:checked ~ .cb{background:var(--blue);border-color:var(--blue)}
+  .opt-row input:checked ~ .cb svg{opacity:1;transform:scale(1)}
+
+  .ref-row{
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:10px 13px;border:1.5px solid var(--line);border-radius:14px;background:#fff;
+  }
+  .ref-row .ot{display:block;font-size:13.5px;font-weight:700;color:var(--navy);line-height:1.4}
+  .ref-row .os{display:block;margin-top:2px;font-size:11.5px;font-weight:600;color:var(--muted);line-height:1.4}
+  .stepper{flex:none;display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:12px;background:var(--sky);border:1px solid var(--line)}
+  .step-btn{width:44px;height:44px;border-radius:9px;display:grid;place-items:center;background:#fff;border:1px solid var(--line);color:var(--blue);transition:transform .12s ease,opacity .15s ease,background .15s ease}
+  .step-btn:hover{background:var(--sky2)}
+  .step-btn:active:not(:disabled){transform:scale(.94)}
+  .step-btn:disabled{opacity:.32;cursor:default}
+  .step-btn svg{width:16px;height:16px}
+  .step-count{min-width:32px;text-align:center;font-size:15px;font-weight:800;color:var(--navy);font-variant-numeric:tabular-nums}
+
+  .calc-result{position:relative;overflow:hidden;background:var(--deep);color:#fff;padding:clamp(24px,3.4vw,36px);display:flex;flex-direction:column}
+  .calc-result::after{content:'';position:absolute;right:-110px;top:-110px;width:290px;height:290px;border-radius:50%;border:1px solid rgba(255,255,255,.09);pointer-events:none}
+  .calc-result > *{position:relative;z-index:1}
+  .res-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .res-label{font-size:12.5px;font-weight:700;color:#9DBAD6}
+  .res-meta{font-size:11.5px;font-weight:700;color:#D5E5F4;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:4px 10px;white-space:nowrap}
+  .res-total{display:flex;align-items:baseline;gap:5px;margin-top:8px}
+  .res-total .num{font-size:clamp(38px,5.4vw,48px);font-weight:800;letter-spacing:-0.04em;line-height:1.12;color:#fff;font-variant-numeric:tabular-nums}
+  .res-total .won{font-size:18px;font-weight:700;color:#fff}
+  .res-total .num.bump{animation:bump .24s ease-out}
+  @keyframes bump{0%{transform:translateY(3px);opacity:.55}100%{transform:none;opacity:1}}
+  .res-lines{margin-top:16px;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:8px}
+  .rline{display:flex;justify-content:space-between;gap:14px;font-size:12.5px;font-weight:600;color:#C4D8EC;line-height:1.45}
+  .rline span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums;color:#fff;font-weight:700}
+  .rline.disc span:last-child{color:#9CD0FF}
+  .res-split{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:16px}
+  .res-cell{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:11px 13px}
+  .res-cell.balance{background:rgba(255,255,255,.11)}
+  .res-cell .k{font-size:11px;font-weight:700;color:#9DBAD6}
+  .res-cell .v{margin-top:2px;font-size:16px;font-weight:800;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .res-fee{display:flex;align-items:flex-start;gap:7px;margin-top:14px;font-size:11.5px;font-weight:600;line-height:1.6;color:#B4CEE6}
+  .res-fee svg{flex:none;width:15px;height:15px;color:#8FC1F2;margin-top:2px}
+  .res-fee b{color:#fff;font-weight:700}
+  .res-fee .nw{white-space:nowrap}
+  .res-cta{
+    margin-top:18px;min-height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:9px;
+    background:#fff;color:var(--deep);font-size:15px;font-weight:800;letter-spacing:-0.02em;
+    transition:background .15s ease,transform .15s ease;
+  }
+  .res-cta:hover{background:var(--sky)}
+  .res-cta:active{transform:scale(.985)}
+  .res-cta svg{width:19px;height:19px;color:var(--blue);flex:none}
+  .res-note{margin-top:10px;font-size:11px;line-height:1.55;color:#8CA7C1;font-weight:500}
+
+  /* ============ PROCESS ============ */
+  .steps{display:block;max-width:760px;margin:0 auto}
+  .step{position:relative;padding:0 0 26px 60px}
+  .step:last-child{padding-bottom:0}
+  .step:not(:last-child)::after{content:'';position:absolute;left:21px;top:46px;bottom:2px;width:2px;background:var(--line)}
+  .step-num{
+    position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;
+    display:grid;place-items:center;background:#fff;border:2px solid var(--blue);
+    color:var(--blue);font-size:15px;font-weight:800;font-variant-numeric:tabular-nums;
+  }
+  .step h3{font-size:16.5px;font-weight:800;letter-spacing:-0.025em;color:var(--navy);line-height:1.45;padding-top:8px}
+  .step p{margin-top:4px;font-size:13.5px;line-height:1.68;color:var(--muted);font-weight:500}
+  @media (min-width:960px){
+    .steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;max-width:none;position:relative}
+    .steps::before{content:'';position:absolute;top:22px;left:10%;right:10%;height:2px;background:var(--line)}
+    .step{padding:0;text-align:center}
+    .step:not(:last-child)::after{display:none}
+    .step-num{position:relative;margin:0 auto 16px}
+    .step h3{padding-top:0;font-size:15.5px;min-height:2.9em}
+    .step p{font-size:13px}
+  }
+
+  /* ============ REFUND ============ */
+  .refund-grid{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:820px){.refund-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+  .rcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px 20px}
+  .rcard .rk{font-size:12.5px;font-weight:700;color:var(--muted);line-height:1.45}
+  .rcard .rv{margin-top:6px;font-size:clamp(30px,4.2vw,38px);font-weight:800;letter-spacing:-0.04em;color:var(--navy);line-height:1.15}
+  .rcard.best .rv{color:var(--blue)}
+  .rcard .rv small{font-size:15px;font-weight:700;margin-left:5px;letter-spacing:-0.02em}
+  .rcard .rd{margin-top:8px;font-size:13.5px;font-weight:600;line-height:1.62;color:var(--text)}
+  .refund-note{margin-top:16px;text-align:center;font-size:12.5px;font-weight:600;color:var(--muted)}
+
+  /* ============ FAQ ============ */
+  .faq-list{max-width:860px;margin:0 auto;display:flex;flex-direction:column;gap:10px}
+  .faq-item{border:1px solid var(--line);border-radius:18px;background:#fff;transition:border-color .2s ease,background .2s ease;overflow:hidden}
+  .faq-item.open{border-color:#B7D4F0;background:var(--sky)}
+  .faq-q{width:100%;display:flex;align-items:flex-start;gap:11px;padding:17px 16px;text-align:left;min-height:56px}
+  .faq-q .q{flex:none;font-size:15px;font-weight:800;color:var(--blue);line-height:1.55}
+  .faq-q .qt{flex:1;font-size:15px;font-weight:700;letter-spacing:-0.02em;color:var(--navy);line-height:1.55}
+  .faq-q .ic{flex:none;width:22px;height:22px;color:var(--muted);margin-top:1px;transition:transform .25s ease,color .2s ease}
+  .faq-item.open .faq-q .ic{transform:rotate(45deg);color:var(--blue)}
+  .faq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease}
+  .faq-item.open .faq-a{grid-template-rows:1fr}
+  .faq-a-in{overflow:hidden;min-height:0}
+  .faq-a-in p{padding:0 18px 10px 44px;font-size:14px;font-weight:500;line-height:1.78;color:var(--text)}
+  .faq-a-in p b{color:var(--navy);font-weight:800}
+  .faq-a-in p:last-child{padding-bottom:19px}
+  .faq-opts{display:flex;flex-direction:column;gap:6px;padding:0 18px 12px 44px}
+  .faq-opts:last-child{padding-bottom:19px}
+  .faq-opts li{display:flex;align-items:flex-start;gap:8px;padding:9px 11px;border:1px solid var(--line);border-radius:11px;background:#fff;font-size:13px;font-weight:600;line-height:1.55;color:var(--navy)}
+  .faq-opts li .n{flex:none;display:grid;place-items:center;width:18px;height:18px;margin-top:1px;border-radius:50%;background:var(--sky2);color:var(--blue);font-size:10.5px;font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+  .faq-opts li b{font-weight:800;color:var(--navy)}
+  .faq-pills{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:0 18px 12px 44px}
+  .faq-pills:last-child{padding-bottom:19px}
+  .faq-pills .pill{display:inline-flex;align-items:center;padding:7px 13px;border-radius:999px;background:#fff;border:1.5px solid var(--blue);color:var(--blue);font-size:13px;font-weight:800;line-height:1.3}
+  .faq-pills em{font-style:normal;font-size:12px;font-weight:700;color:var(--muted)}
+  @media (min-width:640px){
+    .faq-q{padding:19px 22px;gap:13px}
+    .faq-q .qt{font-size:15.5px}
+    .faq-a-in p{padding:0 56px 11px 54px;font-size:14.5px}
+    .faq-a-in p:last-child{padding-bottom:21px}
+    .faq-opts{padding:0 56px 13px 54px;gap:7px}
+    .faq-opts:last-child{padding-bottom:21px}
+    .faq-opts li{padding:10px 13px;font-size:13.5px}
+    .faq-pills{padding:0 56px 13px 54px}
+    .faq-pills:last-child{padding-bottom:21px}
+  }
+
+  /* ============ CTA BANNER ============ */
+  .cta-wrap{padding:0 0 clamp(56px,7vw,90px);background:var(--white)}
+  .cta-banner{position:relative;overflow:hidden;background:var(--deep);border-radius:28px;padding:clamp(38px,5.8vw,66px) 22px;text-align:center}
+  .cta-banner::before,.cta-banner::after{content:'';position:absolute;border-radius:50%;border:1px solid rgba(255,255,255,.09);pointer-events:none}
+  .cta-banner::before{width:430px;height:430px;left:-170px;bottom:-230px}
+  .cta-banner::after{width:330px;height:330px;right:-120px;top:-170px}
+  .cta-in{position:relative;z-index:1;max-width:660px;margin:0 auto}
+  .cta-chip{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);color:#fff;font-size:12.5px;font-weight:700;line-height:1.4}
+  .cta-chip svg{width:14px;height:14px;color:#9CD0FF}
+  .cta-banner h2{margin-top:18px;font-size:clamp(23px,4.4vw,38px);line-height:1.32;font-weight:800;letter-spacing:-0.035em;color:#fff}
+  .cta-banner h2 .hl{font-family:var(--font-serif);font-weight:600;letter-spacing:.01em;font-size:1.07em;color:var(--yellow)}
+  .cta-banner p{margin-top:13px;font-size:14.5px;line-height:1.72;color:#C5D9EC;font-weight:500}
+  .cta-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-top:26px}
+  @media (max-width:519px){.cta-actions .btn{flex:1 1 100%}}
+
+  /* ============ FOOTER ============ */
+  footer{background:var(--white);border-top:1px solid var(--line);padding:38px 0 28px}
+  .foot-top{display:flex;flex-direction:column;gap:20px}
+  @media (min-width:820px){.foot-top{flex-direction:row;justify-content:space-between;align-items:flex-start;gap:32px}}
+  .foot-brand{max-width:430px}
+  .foot-brand .brand{font-size:21px}
+  .foot-brand p{margin-top:11px;font-size:12.5px;line-height:1.72;color:var(--muted);font-weight:500}
+  .foot-links{display:flex;flex-wrap:wrap;gap:8px}
+  .foot-link{
+    display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;
+    border:1px solid var(--line);border-radius:12px;background:#fff;
+    font-size:12.5px;font-weight:700;color:var(--navy);transition:background .15s ease,border-color .15s ease;
+  }
+  .foot-link:hover{background:var(--sky);border-color:#BBD6EF}
+  .foot-link svg{width:17px;height:17px;color:var(--blue);flex:none}
+  .foot-bottom{
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;
+    margin-top:26px;padding-top:16px;border-top:1px solid var(--line);
+    font-size:11.5px;font-weight:600;color:var(--muted);
+  }
+
+  /* ============ MOBILE STICKY BAR ============ */
+  .mbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:60;
+    display:flex;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-top:1px solid var(--line);
+  }
+  .mbar .btn{flex:1;min-height:50px;border-radius:13px;font-size:14.5px;padding:0 14px}
+  .mbar .btn-ghost{flex:0 0 auto}
+  @media (min-width:760px){.mbar{display:none}}
+  @media (max-width:759px){footer{padding-bottom:calc(98px + env(safe-area-inset-bottom))}}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition-duration:.01ms !important;animation-duration:.01ms !important}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#top" aria-label="INSTEAD LAB 처음으로"><span class="mark" aria-hidden="true"></span>INSTEAD LAB</a>
+    <nav class="nav" aria-label="페이지 이동">
+      <a href="#trust">강점</a>
+      <a href="#pricing">요금 안내</a>
+      <a href="#calc">예상 견적</a>
+      <a href="#process">이용 절차</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+    <a class="top-cta" href="https://pf.kakao.com/_apaxaX" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.4c0-4 3.6-7 8-7s8 3 8 7-3.6 7-8 7c-.9 0-1.8-.1-2.6-.4L5 20l1.2-3.5C4.8 15.4 4 13.5 4 11.4Z"/></svg>
+      카카오톡 상담
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-bg" aria-hidden="true"><div class="orb"></div><div class="grid"></div></div>
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-badge"><i aria-hidden="true"></i>대표부부가 직접 운영하는 프리미엄 축의대 대행</div>
+          <h1 id="hero-title">축의대의 모든 순간을<br><span class="brandline">INSTEAD LAB</span>이<br>대신합니다</h1>
+          <p class="hero-sub">축의금 접수·식권 배부부터 <span class="nw">1인 1캠</span> 라이브 생중계, 당일 봉투 정산까지. <span class="nw">2인 1조</span>가 역할을 나눠 예식의 가장 바쁜 순간을 빈틈없이 운영합니다.</p>
+          <div class="chips">
+            <span class="chip chip-main"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>경북 전 지역 출장비 무료</span>
+            <span class="chip chip-sub">그 외 지역 별도 문의</span>
+          </div>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://pf.kakao.com/_apaxaX" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.4c0-4 3.6-7 8-7s8 3 8 7-3.6 7-8 7c-.9 0-1.8-.1-2.6-.4L5 20l1.2-3.5C4.8 15.4 4 13.5 4 11.4Z"/></svg>
+              카카오톡 상담하기
+            </a>
+            <a class="btn btn-ghost" href="#calc">
+              요금 계산해보기
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </a>
+          </div>
+          <div class="hero-note">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>계약금 100,000원</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>예식 6개월 전까지 100% 환불</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>정식 사업자 · 현금영수증 발행</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hv-orb"></div>
+          <div class="ledger" id="ledger">
+            <div class="ledger-top">
+              <span class="live"><i></i>LIVE</span>
+              <span class="ledger-title">축의대 실시간 장부</span>
+              <span class="ledger-time" id="ledgerClock">13:24</span>
+            </div>
+            <div class="lrows" id="ledgerRows">
+              <div class="lrow">
+                <div><div class="lname">신랑 측 · 대학 동기</div><div class="lsub">식권 2매</div></div>
+                <div class="lamt">100,000<small>원</small></div>
+              </div>
+              <div class="lrow">
+                <div><div class="lname">신부 측 · 직장 동료</div><div class="lsub">식권 4매 · <b>계좌이체 확인</b></div></div>
+                <div class="lamt">200,000<small>원</small></div>
+              </div>
+              <div class="lrow">
+                <div><div class="lname">신랑 측 · 친구</div><div class="lsub">식권 1매</div></div>
+                <div class="lamt">50,000<small>원</small></div>
+              </div>
+              <div class="lrow">
+                <div><div class="lname">신부 측 · 가족</div><div class="lsub">식권 2매</div></div>
+                <div class="lamt">100,000<small>원</small></div>
+              </div>
+            </div>
+            <div class="ledger-sum">
+              <div class="sum-cell"><div class="k">접수 건수</div><div class="v" id="ledgerCount">38건</div></div>
+              <div class="sum-cell"><div class="k">누적 접수 금액</div><div class="v" id="ledgerTotal">3,840,000원</div></div>
+            </div>
+            <div class="ledger-foot">
+              <span class="lf-dot"></span>
+              INSTEAD LAB 장부 시스템 · 실시간 기록 중
+            </div>
+          </div>
+          <div class="float-chip fc-a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><circle cx="17" cy="9" r="2.4"/><path d="M16.2 14.6c2.5 0 4.2 1.6 4.8 4.2"/></svg>2인 1조 분리 운영</div>
+          <div class="float-chip fc-b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5h16v11.5H4z"/><path d="M4 7.5l8 5 8-5"/></svg>당일 봉투 정산</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TRUST ================= -->
+  <section class="sec sec-sky" id="trust" aria-labelledby="trust-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="trust-title">왜 INSTEAD LAB일까요?</h2>
+        <p>축의대에서 가장 중요한 건 실수 없는 기록과 끊김 없는 흐름. <br>다섯 가지 원칙으로 운영합니다.</p>
+      </div>
+      <div class="trust-grid">
+        <article class="tcard">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c.6-3 2.8-4.8 5.5-4.8s4.9 1.8 5.5 4.8"/><circle cx="17" cy="9" r="2.4"/><path d="M16.2 14.6c2.5 0 4.2 1.6 4.8 4.2"/></svg>
+          <div><h3>2인 1조 분리 운영</h3><p>접수·식권 배부와 정산을 서로 다른 담당자가 나눠 맡아, 바쁜 순간에도 흐름이 끊기지 않습니다.</p></div>
+        </article>
+        <article class="tcard">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6.5" width="12" height="11" rx="2.5"/><path d="M15 10.6l5-2.6v8l-5-2.6"/></svg>
+          <div><h3>1인 1캠 라이브 생중계</h3><p>베이직부터 기본 포함. 1인 1캠 라이브 생중계로 현장을 실시간 중계해 예식장 밖에서도 상황을 볼 수 있습니다.</p></div>
+        </article>
+        <article class="tcard">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M4 9h16M4 14.5h16M10 3.5v17"/></svg>
+          <div><h3>INSTEAD LAB 장부 시스템 &amp; 당일 봉투 정산</h3><p>모든 접수 내역이 INSTEAD LAB 장부 시스템에 실시간으로 기록되고, 예식 당일 봉투를 현장에서 바로 정산합니다.</p></div>
+        </article>
+        <article class="tcard">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8l4 4v13H6a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 6 3.5Z"/><path d="M14 3.5V8h4.5"/><path d="M8.5 14l2.2 2.2 4-4.4"/></svg>
+          <div><h3>계좌이체 식권 확인서 &amp; 마감 인수확인서</h3><p>계좌이체 하객용 식권 확인서를 따로 운영하고, 마감 시 인수확인서에 서명해 모든 인계를 확인합니다.</p></div>
+        </article>
+        <article class="tcard">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l7 2.8v5.4c0 4.2-2.9 7.4-7 8.8-4.1-1.4-7-4.6-7-8.8V6.3l7-2.8Z"/><path d="M8.8 12l2.2 2.2 4.2-4.4"/></svg>
+          <div><h3>정식 사업자 등록 · 현금영수증 발행</h3><p>정식 사업자로 등록된 업체이며, 현금영수증 발행이 가능해 안심하고 맡기실 수 있습니다.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICING ================= -->
+  <section class="sec" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="pricing-title">상품 &amp; 요금 안내</h2>
+        <p>오픈가로 부담 없이 시작하고, 필요할 때 더 알찬 구성을 선택하세요.</p>
+        <span class="head-pill">한 측(2인 1조) 기준 · 양측 예식은 2배</span>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <h3>베이직</h3>
+          <p class="plan-desc">받은 봉투 그대로, 안심하고 맡기는 기본 구성</p>
+          <div class="plan-price">
+            <div class="plan-normal">정상가 <s>250,000원</s></div>
+            <div class="plan-now"><span class="tag">오픈가</span><span class="num">200,000</span><span class="won">원</span></div>
+            <div class="plan-promo"><span>2027년 1·2월 예식 10% 할인</span><b>180,000원</b></div>
+          </div>
+          <ul class="plan-feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>2인 1조 분리 운영</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>1인 1캠 라이브 생중계</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>축의금 접수 · 식권 배부</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>성함 및 배부한 식권 개수 장부 기록</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>금액 확인 없이 받은 봉투 그대로 인계</li>
+          </ul>
+          <div class="plan-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8h.01"/></svg><span>봉투를 열어보지 않고 그대로 전달하기 때문에, 봉투 개봉을 원하지 않으시거나 직접 확인하는 걸 선호하시는 분들께 추천드립니다.</span></div>
+          <button class="plan-btn" type="button" data-pick="basic">이 상품으로 견적 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </article>
+
+        <article class="plan featured">
+          <span class="plan-badge">추천</span>
+          <h3>스탠다드</h3>
+          <p class="plan-desc">금액 확인과 기록까지 챙기는 실속 구성</p>
+          <div class="plan-price">
+            <div class="plan-normal">정상가 <s>300,000원</s></div>
+            <div class="plan-now"><span class="tag">오픈가</span><span class="num">250,000</span><span class="won">원</span></div>
+            <div class="plan-promo"><span>2027년 1·2월 예식 10% 할인</span><b>225,000원</b></div>
+          </div>
+          <ul class="plan-feats">
+            <li class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>베이직 전체 포함</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>축의금 접수 · 식권 배부</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>축의금 봉투를 열어 금액 확인</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>금액 확인 후 장부에 금액까지 함께 기재</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>금액 확인 후 봉투에 다시 담아 인계</li>
+          </ul>
+          <div class="plan-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8h.01"/></svg><span>봉투 개봉과 금액 기록을 대신 챙겨, 당일 정산까지 매끄럽게 이어지는 구성을 원하실 때 추천드립니다.</span></div>
+          <button class="plan-btn" type="button" data-pick="standard">이 상품으로 견적 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </article>
+
+        <article class="plan">
+          <h3>프리미엄</h3>
+          <p class="plan-desc">권종별 분류까지, 가장 완성도 높은 구성</p>
+          <div class="plan-price">
+            <div class="plan-normal">정상가 <s>350,000원</s></div>
+            <div class="plan-now"><span class="tag">오픈가</span><span class="num">300,000</span><span class="won">원</span></div>
+            <div class="plan-promo"><span>2027년 1·2월 예식 10% 할인</span><b>270,000원</b></div>
+          </div>
+          <ul class="plan-feats">
+            <li class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>스탠다드 전체 포함</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>축의금 접수 · 식권 배부</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>축의금 봉투를 열어 금액 확인 후 장부에 금액까지 함께 기재</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>축의금을 모두 봉투에서 꺼내 권종별(만원권·오만원권)로 분류하여 인계</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>완성본 장부 제공</li>
+          </ul>
+          <div class="plan-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8h.01"/></svg><span>신랑·신부가 정산하기 가장 편한 구성입니다.</span></div>
+          <button class="plan-btn" type="button" data-pick="premium">이 상품으로 견적 보기<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </article>
+      </div>
+
+      <p class="plan-shared"><span><b>2인 1조 분리 운영 · 1인 1캠 라이브 생중계 · INSTEAD LAB 장부 시스템</b>은 모든 상품에 기본 포함됩니다.</span></p>
+
+      <div class="extra">
+        <span class="extra-title"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-6.5M4 9.5V5a1.5 1.5 0 0 1 1.5-1.5h13A1.5 1.5 0 0 1 20 5v4.5M2.5 9.5h19v3h-19z"/></svg>추가 할인</span>
+        <div class="extra-items">
+          <div class="exi"><span class="exi-t">계약 후기<b>-10,000원</b></span><span class="exi-s">개인 블로그 또는 웨딩 카페 중 한 곳에 작성 시 할인 적용</span></div>
+          <div class="exi"><span class="exi-t">본식 이용 후기<b>-10,000원</b></span><span class="exi-s">개인 블로그 또는 웨딩 카페 중 한 곳에 작성 시 할인 적용</span></div>
+          <div class="exi"><span class="exi-t">추천인 코드<b>-5,000원 · 무제한 중복 가능</b></span></div>
+        </div>
+        <span class="extra-note">계약 후기·본식 이용 후기 할인은 <b>개인 블로그 또는 웨딩 카페 중 한 곳</b>에 후기를 작성하시면 적용됩니다. · <b>출장비는 각종 할인 적용 불가</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALCULATOR ================= -->
+  <section class="sec sec-sky2" id="calc" aria-labelledby="calc-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="calc-title">예상 견적 계산기</h2>
+        <p>예식 구분과 상품, 받으실 수 있는 할인을 선택해 보세요. <br>실시간으로 예상 금액과 잔금을 계산해 드립니다.</p>
+      </div>
+
+      <div class="calc-card">
+        <div class="calc-controls">
+          <div class="cfield">
+            <div class="cfield-label" id="lbl-side">예식 구분</div>
+            <div class="seg" role="group" aria-labelledby="lbl-side">
+              <button type="button" class="on" data-side="1" aria-pressed="true">한 측</button>
+              <button type="button" data-side="2" aria-pressed="false">양측 <em>×2</em></button>
+            </div>
+          </div>
+
+          <div class="cfield">
+            <div class="cfield-label" id="lbl-tier">상품 선택 <small>한 측 오픈가 기준</small></div>
+            <div class="tiers" role="group" aria-labelledby="lbl-tier">
+              <button type="button" class="tier on" data-tier="basic" aria-pressed="true"><span class="tn">베이직</span><span class="tp">200,000원</span></button>
+              <button type="button" class="tier" data-tier="standard" aria-pressed="false"><span class="rec">추천</span><span class="tn">스탠다드</span><span class="tp">250,000원</span></button>
+              <button type="button" class="tier" data-tier="premium" aria-pressed="false"><span class="tn">프리미엄</span><span class="tp">300,000원</span></button>
+            </div>
+          </div>
+
+          <div class="cfield">
+            <div class="cfield-label">할인 옵션</div>
+
+            <label class="opt-row" for="promoToggle">
+              <input type="checkbox" id="promoToggle">
+              <span class="otext"><span class="ot">2027년 1·2월 잔여타임 10% 추가 할인</span><span class="os">1·2월 예식 한정 · 오픈가에서 10% 추가</span></span>
+              <span class="sw" aria-hidden="true"></span>
+            </label>
+
+            <label class="opt-row" for="revContract">
+              <input type="checkbox" id="revContract">
+              <span class="otext"><span class="ot">계약 후기 작성</span><span class="os">개인 블로그 또는 웨딩 카페 중 한 곳에 작성 시 할인 적용</span></span>
+              <span class="op">-10,000원</span>
+              <span class="cb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+            </label>
+
+            <label class="opt-row" for="revWedding">
+              <input type="checkbox" id="revWedding">
+              <span class="otext"><span class="ot">본식 이용 후기 작성</span><span class="os">개인 블로그 또는 웨딩 카페 중 한 곳에 작성 시 할인 적용</span></span>
+              <span class="op">-10,000원</span>
+              <span class="cb" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+            </label>
+
+            <div class="ref-row">
+              <div class="otext"><span class="ot">추천인 코드</span><span class="os">1개당 -5,000원 · 무제한 중복 가능</span></div>
+              <div class="stepper">
+                <button type="button" class="step-btn" id="refMinus" aria-label="추천인 코드 빼기" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg></button>
+                <span class="step-count" id="refCount" aria-live="polite">0</span>
+                <button type="button" class="step-btn" id="refPlus" aria-label="추천인 코드 더하기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-result" aria-live="polite">
+          <div class="res-top">
+            <span class="res-label">예상 견적</span>
+            <span class="res-meta" id="resMeta">베이직 · 한 측</span>
+          </div>
+          <div class="res-total"><span class="num" id="resTotalNum">200,000</span><span class="won">원</span></div>
+          <div class="res-lines" id="resLines"></div>
+          <div class="res-split">
+            <div class="res-cell"><div class="k">계약금</div><div class="v" id="resDeposit">100,000원</div></div>
+            <div class="res-cell balance"><div class="k">예식 당일 잔금</div><div class="v" id="resBalance">100,000원</div></div>
+          </div>
+          <div class="res-fee">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            <span>출장비 안내 — <b>경북 전 지역 무료</b> · 그 외 지역 별도 문의<span class="nw">(할인 불가)</span></span>
+          </div>
+          <a class="res-cta" href="https://pf.kakao.com/_apaxaX" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.4c0-4 3.6-7 8-7s8 3 8 7-3.6 7-8 7c-.9 0-1.8-.1-2.6-.4L5 20l1.2-3.5C4.8 15.4 4 13.5 4 11.4Z"/></svg>
+            카카오톡으로 일정·견적 문의하기
+          </a>
+          <p class="res-note">표시된 금액은 예상 금액이며, 최종 견적과 가능 일정은 카카오톡 상담으로 확정됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROCESS ================= -->
+  <section class="sec" id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="process-title">이용 절차</h2>
+        <p>문의부터 예식 당일까지, 다섯 단계로 진행됩니다.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <h3>카카오톡 문의 &amp; 일정 확인</h3>
+          <p>예식 일시·장소·하객 규모를 보내주시면 가능한 일정과 상품을 바로 안내해 드립니다.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <h3>상세 예약 신청서 작성</h3>
+          <p>식권 보증 인원과 제공 수량, 정산 방식 등 운영에 필요한 내용을 신청서로 정리합니다.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <h3>계약서 작성 &amp; 계약금 100,000원</h3>
+          <p>계약서를 작성하고 계약금 10만 원을 입금하시면 예식 일정이 확정됩니다.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">4</span>
+          <h3>예식 D-1 맞춤 운영매뉴얼 공유</h3>
+          <p>예식 전날, 현장에 맞춘 운영 매뉴얼을 공유해 혼주와 미리 확인합니다.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">5</span>
+          <h3>예식 당일 1시간 전 도착 · 운영 · 잔금 정산</h3>
+          <p>예식 1시간 전에 도착해 준비를 마치고, 마감 후 당일 잔금을 정산합니다.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= REFUND ================= -->
+  <section class="sec sec-sky" id="refund" aria-labelledby="refund-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="refund-title">취소·환불 규정</h2>
+        <p>계약금 환불 기준을 투명하게 안내드립니다.</p>
+      </div>
+      <div class="refund-grid">
+        <article class="rcard best">
+          <div class="rk">예식일 기준 6개월 전까지</div>
+          <div class="rv">100%<small>환불</small></div>
+          <p class="rd">계약금 전액을 환불해 드립니다.</p>
+        </article>
+        <article class="rcard">
+          <div class="rk">예식일 기준 3개월 전까지</div>
+          <div class="rv">50%<small>환불</small></div>
+          <p class="rd">계약금의 50%를 환불해 드립니다.</p>
+        </article>
+        <article class="rcard">
+          <div class="rk">3개월 미만 ~ 당일</div>
+          <div class="rv">환불 불가</div>
+          <p class="rd">일정 변경은 당사 일정이 가능한 경우 조율해 드립니다.</p>
+        </article>
+      </div>
+      <p class="refund-note">모든 환불 기준은 예식일을 기준으로 계산됩니다.</p>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">자주 묻는 질문</h2>
+        <p>예신님들이 가장 많이 궁금해하시는 내용을 모았습니다.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">베이직에도 라이브 생중계가 포함되나요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><div class="faq-a-in"><p>네, 베이직부터 <b>1인 1캠 라이브 생중계</b>가 기본 포함입니다. 1인 1캠으로 현장을 실시간 중계해, 예식장 밖에서도 축의대 현장 상황을 바로 확인하실 수 있습니다.</p></div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">베이직·스탠다드·프리미엄은 어떻게 다른가요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><div class="faq-a-in">
+            <p>세 상품 모두 축의금 접수·식권 배부와 1인 1캠 라이브 생중계가 기본 포함이며, <b>축의금 봉투를 어떻게 인계하는지</b>가 가장 큰 차이입니다.</p>
+            <ul class="faq-opts">
+              <li><span class="n">1</span><span><b>베이직</b> — 금액 확인 없이 받은 봉투 그대로 인계</span></li>
+              <li><span class="n">2</span><span><b>스탠다드</b> — 봉투를 열어 금액 확인·장부 기재 후, 봉투에 다시 담아 인계</span></li>
+              <li><span class="n">3</span><span><b>프리미엄</b> — 봉투를 열어 금액 확인·장부 기재 후, 권종별(만원권·오만원권)로 분류하여 인계</span></li>
+            </ul>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">계좌이체 하객이 식권을 요청하거나 축의금을 따로 전달하면 어떻게 하나요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><div class="faq-a-in">
+            <p>현장에서 임의로 판단하지 않고, 상세 예약 신청서에서 아래 방식 중 미리 선택해 주시면 그대로 진행합니다.</p>
+            <ol class="faq-opts">
+              <li><span class="n">1</span><span>계좌이체 내역 확인 후 식권 전달</span></li>
+              <li><span class="n">2</span><span>내역 확인 없이 장부 기록 후 식권 전달</span></li>
+              <li><span class="n">3</span><span>축의대에서 식권 제공 불가 안내 후 신랑·신부 또는 혼주에게 문의하도록 안내</span></li>
+              <li><span class="n">4</span><span>기타 (직접 요청하신 기준 반영)</span></li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">식권을 잃어버리거나 추가로 요청하면 어떻게 하나요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4"><div class="faq-a-in">
+            <p>상세 예약 신청서에서 아래 방식 중 미리 선택해 주시면 그대로 진행합니다.</p>
+            <ol class="faq-opts">
+              <li><span class="n">1</span><span>장부 확인 후 추가 제공</span></li>
+              <li><span class="n">2</span><span>추가 제공 불가 안내 후 신랑·신부 또는 혼주에게 문의하도록 안내</span></li>
+              <li><span class="n">3</span><span>기타 (직접 요청하신 기준 반영)</span></li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">축의금 반환을 요청하는 하객이 있으면 어떻게 하나요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5"><div class="faq-a-in">
+            <p>상세 예약 신청서에서 아래 방식 중 미리 선택해 주시면 그대로 진행합니다.</p>
+            <ol class="faq-opts">
+              <li><span class="n">1</span><span>장부에 이름 확인 후 반환</span></li>
+              <li><span class="n">2</span><span>현장 반환 불가 안내 후 신랑·신부 또는 혼주에게 문의하도록 안내</span></li>
+              <li><span class="n">3</span><span>기타 (직접 요청하신 기준 반영)</span></li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">예식 중 식권이 부족하면 어떻게 하나요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6"><div class="faq-a-in">
+            <p>상세 예약 신청서에서 아래 방식 중 미리 선택해 주시면 그대로 진행합니다.</p>
+            <ol class="faq-opts">
+              <li><span class="n">1</span><span>예식장에 현장 추가 요청</span></li>
+              <li><span class="n">2</span><span>식권 소진 안내 후 신랑·신부에게 별도 안내</span></li>
+              <li><span class="n">3</span><span>기타 (직접 요청하신 기준 반영)</span></li>
+            </ol>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">잔여 식권·축의금 인수인계와 식권 정산은 어떻게 하나요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><div class="faq-a-in">
+            <p>신랑·신부 측 식권 정산 방식은 상세 예약 신청서에서 아래 중 하나를 선택해 주시면 그대로 진행합니다.</p>
+            <div class="faq-pills"><span class="pill">통합 정산</span><em>또는</em><span class="pill">별도 정산</span></div>
+            <p>잔여 식권과 축의금 가방은 신청서에 미리 지정해 주신 <b>인수자에게만 인계</b>합니다. 인수자가 변경될 경우에는 사전에 안내해 주셔야 하며, 당일에는 신원 확인 및 변경 확인 절차가 진행될 수 있습니다.</p>
+          </div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">출장비는 어떻게 되나요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8"><div class="faq-a-in"><p>경북 전 지역은 출장비가 무료입니다. 그 외 지역은 웨딩홀 위치에 따라 별도로 안내해 드리며, 출장비에는 할인이 적용되지 않습니다.</p></div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a9" id="faq-q9">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">계약금·잔금 결제와 현금영수증은요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a9" role="region" aria-labelledby="faq-q9"><div class="faq-a-in"><p>계약금 100,000원을 먼저 입금하시면 일정이 확정되고, 잔금은 예식 당일 정산합니다. 정식 사업자 등록 업체로 현금영수증 발행이 가능합니다.</p></div></div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a10" id="faq-q10">
+            <span class="q" aria-hidden="true">Q.</span>
+            <span class="qt">방문 상담이 가능한가요?</span>
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+          <div class="faq-a" id="faq-a10" role="region" aria-labelledby="faq-q10"><div class="faq-a-in"><p>출장 전문 운영으로 카카오톡 비대면 상담으로 빠르고 정확하게 도와드리고 있습니다. 예식 일시와 장소를 남겨주시면 가능한 일정을 바로 확인해 드립니다.</p></div></div>
+        </div>
+
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <div class="cta-wrap">
+    <div class="wrap">
+      <div class="cta-banner">
+        <div class="cta-in">
+          <span class="cta-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>경북 전 지역 출장비 무료 · 그 외 지역 별도 문의</span>
+          <h2>예식의 그날, 축의대는<br><span class="hl">INSTEAD LAB</span>에 맡기세요</h2>
+          <p>카카오톡으로 예식 일시와 장소를 보내주시면 가능한 일정과 정확한 견적을 빠르게 안내해 드립니다.</p>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="https://pf.kakao.com/_apaxaX" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.4c0-4 3.6-7 8-7s8 3 8 7-3.6 7-8 7c-.9 0-1.8-.1-2.6-.4L5 20l1.2-3.5C4.8 15.4 4 13.5 4 11.4Z"/></svg>
+              카카오톡 상담하기
+            </a>
+            <a class="btn btn-outline" href="#calc">요금 계산해보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <span class="brand"><span class="mark" aria-hidden="true"></span>INSTEAD LAB</span>
+        <p>대표부부가 직접 운영하는 프리미엄 축의대 대행. 축의금 접수부터 식권 배부·정산까지 빈틈없이 운영합니다.</p>
+      </div>
+      <div class="foot-links">
+        <a class="foot-link" href="https://pf.kakao.com/_apaxaX" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.4c0-4 3.6-7 8-7s8 3 8 7-3.6 7-8 7c-.9 0-1.8-.1-2.6-.4L5 20l1.2-3.5C4.8 15.4 4 13.5 4 11.4Z"/></svg>
+          카카오톡 채널
+        </a>
+        <a class="foot-link" href="https://www.instagram.com/instead_lab/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.9" r="0.9" fill="currentColor" stroke="none"/></svg>
+          인스타그램 @instead_lab
+        </a>
+        <a class="foot-link" href="https://www.threads.com/@instead_lab" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>
+          스레드 @instead_lab
+        </a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 INSTEAD LAB</span>
+      <span>정식 사업자 등록 · 현금영수증 발행 가능</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" role="group" aria-label="빠른 상담">
+  <a class="btn btn-ghost" href="#calc">요금 계산</a>
+  <a class="btn btn-primary" href="https://pf.kakao.com/_apaxaX" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11.4c0-4 3.6-7 8-7s8 3 8 7-3.6 7-8 7c-.9 0-1.8-.1-2.6-.4L5 20l1.2-3.5C4.8 15.4 4 13.5 4 11.4Z"/></svg>
+    카카오톡 상담하기
+  </a>
+</div>
+
+<script>
+(function(){
+  var PLANS = {
+    basic:    {name:'베이직',   open:200000},
+    standard: {name:'스탠다드', open:250000},
+    premium:  {name:'프리미엄', open:300000}
+  };
+  var SIDE_LABEL = {1:'한 측', 2:'양측'};
+  var state = {sides:1, tier:'basic', promo:false, revC:false, revW:false, refs:0};
+
+  function fmt(n){ return n.toLocaleString('ko-KR'); }
+  function $(id){ return document.getElementById(id); }
+
+  var sideBtns = document.querySelectorAll('[data-side]');
+  var tierBtns = document.querySelectorAll('[data-tier]');
+  var promoToggle = $('promoToggle');
+  var revContract = $('revContract');
+  var revWedding = $('revWedding');
+  var refMinus = $('refMinus');
+  var refPlus = $('refPlus');
+  var refCount = $('refCount');
+  var resLines = $('resLines');
+  var resMeta = $('resMeta');
+  var resTotalNum = $('resTotalNum');
+  var resDeposit = $('resDeposit');
+  var resBalance = $('resBalance');
+
+  var lastTotal = null;
+
+  function render(){
+    var i;
+    for(i = 0; i < sideBtns.length; i++){
+      var onSide = Number(sideBtns[i].getAttribute('data-side')) === state.sides;
+      sideBtns[i].classList.toggle('on', onSide);
+      sideBtns[i].setAttribute('aria-pressed', onSide ? 'true' : 'false');
+    }
+    for(i = 0; i < tierBtns.length; i++){
+      var onTier = tierBtns[i].getAttribute('data-tier') === state.tier;
+      tierBtns[i].classList.toggle('on', onTier);
+      tierBtns[i].setAttribute('aria-pressed', onTier ? 'true' : 'false');
+    }
+
+    var plan = PLANS[state.tier];
+    var gross = plan.open * state.sides;
+    var promoDisc = state.promo ? Math.round(plan.open * 0.1) * state.sides : 0;
+    var base = gross - promoDisc;
+    var revCDisc = state.revC ? 10000 : 0;
+    var revWDisc = state.revW ? 10000 : 0;
+    var refDisc = state.refs * 5000;
+    var rawExtra = revCDisc + revWDisc + refDisc;
+    var extra = Math.min(rawExtra, base);
+    var total = base - extra;
+    var deposit = Math.min(100000, total);
+    var balance = total - deposit;
+
+    var html = '';
+    html += '<div class="rline"><span>' + plan.name + ' 오픈가' + (state.sides === 2 ? ' × 2' : '') + '</span><span>' + fmt(gross) + '원</span></div>';
+    if(state.promo){
+      html += '<div class="rline disc"><span>1·2월 잔여타임 10% 추가 할인</span><span>-' + fmt(promoDisc) + '원</span></div>';
+    }
+    if(revCDisc){
+      html += '<div class="rline disc"><span>계약 후기 할인</span><span>-' + fmt(revCDisc) + '원</span></div>';
+    }
+    if(revWDisc){
+      html += '<div class="rline disc"><span>본식 이용 후기 할인</span><span>-' + fmt(revWDisc) + '원</span></div>';
+    }
+    if(refDisc){
+      html += '<div class="rline disc"><span>추천인 코드 × ' + state.refs + '</span><span>-' + fmt(refDisc) + '원</span></div>';
+    }
+    if(rawExtra > base){
+      html += '<div class="rline"><span>할인 한도 초과분</span><span>+' + fmt(rawExtra - base) + '원</span></div>';
+    }
+    resLines.innerHTML = html;
+
+    resMeta.textContent = plan.name + ' · ' + SIDE_LABEL[state.sides];
+    resTotalNum.textContent = fmt(total);
+    if(lastTotal !== null && lastTotal !== total){
+      resTotalNum.classList.remove('bump');
+      void resTotalNum.offsetWidth;
+      resTotalNum.classList.add('bump');
+    }
+    lastTotal = total;
+
+    resDeposit.textContent = fmt(deposit) + '원';
+    resBalance.textContent = fmt(balance) + '원';
+    refCount.textContent = String(state.refs);
+    refMinus.disabled = state.refs <= 0;
+  }
+
+  // 예식 구분
+  Array.prototype.forEach.call(sideBtns, function(btn){
+    btn.addEventListener('click', function(){
+      state.sides = Number(btn.getAttribute('data-side'));
+      render();
+    });
+  });
+
+  // 상품 선택
+  Array.prototype.forEach.call(tierBtns, function(btn){
+    btn.addEventListener('click', function(){
+      state.tier = btn.getAttribute('data-tier');
+      render();
+    });
+  });
+
+  // 할인 옵션
+  promoToggle.addEventListener('change', function(){ state.promo = promoToggle.checked; render(); });
+  revContract.addEventListener('change', function(){ state.revC = revContract.checked; render(); });
+  revWedding.addEventListener('change', function(){ state.revW = revWedding.checked; render(); });
+  refPlus.addEventListener('click', function(){ state.refs += 1; render(); });
+  refMinus.addEventListener('click', function(){ if(state.refs > 0){ state.refs -= 1; render(); } });
+
+  // 요금표의 "이 상품으로 견적 보기"
+  Array.prototype.forEach.call(document.querySelectorAll('[data-pick]'), function(btn){
+    btn.addEventListener('click', function(){
+      var pick = btn.getAttribute('data-pick');
+      if(PLANS[pick]){ state.tier = pick; render(); }
+      var el = $('calc');
+      if(el && el.scrollIntoView){ el.scrollIntoView({behavior:'smooth', block:'start'}); }
+    });
+  });
+
+  // FAQ 아코디언
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var wasOpen = item.classList.contains('open');
+      Array.prototype.forEach.call(document.querySelectorAll('.faq-item.open'), function(it){
+        it.classList.remove('open');
+        var q = it.querySelector('.faq-q');
+        if(q){ q.setAttribute('aria-expanded', 'false'); }
+      });
+      if(!wasOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  render();
+})();
+
+(function(){
+  // ===== 축의대 실시간 장부 목업 =====
+  var ledger = document.getElementById('ledger');
+  var rowsEl = document.getElementById('ledgerRows');
+  var countEl = document.getElementById('ledgerCount');
+  var totalEl = document.getElementById('ledgerTotal');
+  var clockEl = document.getElementById('ledgerClock');
+  if(!ledger || !rowsEl || !countEl || !totalEl) return;
+
+  function pad(n){ return (n < 10 ? '0' : '') + n; }
+  function tickClock(){
+    if(!clockEl) return;
+    var d = new Date();
+    clockEl.textContent = pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+  tickClock();
+
+  var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  if(reduce) return; // 움직임 최소화 설정에서는 정적인 장부 그대로
+
+  var START_COUNT = 38;
+  var END_COUNT = 60;
+  var START_TOTAL = 3840000;
+  var TICK_MS = 2500;
+  var START_IDX = 4;
+  var FEED = [
+    {rel:'신부 측 · 가족', sub:'식권 2매', amt:100000},
+    {rel:'신랑 측 · 친구', sub:'식권 1매', amt:50000},
+    {rel:'신부 측 · 직장 동료', sub:'식권 4매 · <b>계좌이체 확인</b>', amt:200000},
+    {rel:'신랑 측 · 대학 동기', sub:'식권 2매', amt:100000},
+    {rel:'신부 측 · 친척', sub:'식권 3매', amt:150000},
+    {rel:'신랑 측 · 가족', sub:'식권 2매', amt:100000},
+    {rel:'신부 측 · 친구', sub:'식권 1매', amt:50000},
+    {rel:'신랑 측 · 직장 동료', sub:'식권 2매 · <b>계좌이체 확인</b>', amt:100000},
+    {rel:'신부 측 · 대학 동기', sub:'식권 3매', amt:150000},
+    {rel:'신랑 측 · 친척', sub:'식권 4매', amt:200000},
+    {rel:'신부 측 · 가족', sub:'식권 1매', amt:50000},
+    {rel:'신랑 측 · 친구', sub:'식권 2매', amt:100000},
+    {rel:'신부 측 · 직장 동료', sub:'식권 2매', amt:100000},
+    {rel:'신랑 측 · 대학 동기', sub:'식권 4매 · <b>계좌이체 확인</b>', amt:200000},
+    {rel:'신부 측 · 친척', sub:'식권 1매', amt:50000}
+  ];
+
+  var initialHTML = rowsEl.innerHTML;
+  var count = START_COUNT;
+  var total = START_TOTAL;
+  var feedIdx = START_IDX;
+  var resetting = false;
+
+  function fmt(n){ return n.toLocaleString('ko-KR'); }
+  function setCount(n){ countEl.textContent = fmt(n) + '건'; }
+  function setTotal(n){ totalEl.textContent = fmt(n) + '원'; }
+
+  function animateNum(el, from, to, dur, suffix){
+    var t0 = null;
+    function frame(ts){
+      if(t0 === null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur);
+      var e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(Math.round(from + (to - from) * e)) + suffix;
+      if(p < 1) window.requestAnimationFrame(frame);
+    }
+    window.requestAnimationFrame(frame);
+  }
+
+  function buildRow(item){
+    var row = document.createElement('div');
+    row.className = 'lrow enter';
+    row.innerHTML = '<div><div class="lname">' + item.rel + '</div><div class="lsub">' + item.sub + '</div></div><div class="lamt">' + fmt(item.amt) + '<small>원</small></div>';
+    return row;
+  }
+
+  function pushEntry(){
+    if(resetting) return;
+    var item = FEED[feedIdx % FEED.length];
+    feedIdx += 1;
+    var prevCount = count;
+    var prevTotal = total;
+    count += 1;
+    total += item.amt;
+
+    var row = buildRow(item);
+    rowsEl.insertBefore(row, rowsEl.firstChild);
+    void row.offsetHeight;
+    row.classList.remove('enter');
+
+    window.setTimeout(function(){
+      while(rowsEl.children.length > 4){
+        rowsEl.removeChild(rowsEl.lastElementChild);
+      }
+    }, 500);
+
+    animateNum(countEl, prevCount, count, 700, '건');
+    animateNum(totalEl, prevTotal, total, 700, '원');
+
+    if(count >= END_COUNT){
+      resetting = true;
+      window.setTimeout(loopReset, 1100);
+    }
+  }
+
+  function loopReset(){
+    ledger.classList.add('is-reset');
+    window.setTimeout(function(){
+      count = START_COUNT;
+      total = START_TOTAL;
+      feedIdx = START_IDX;
+      rowsEl.innerHTML = initialHTML;
+      setCount(count);
+      setTotal(total);
+      ledger.classList.remove('is-reset');
+      resetting = false;
+    }, 360);
+  }
+
+  window.setInterval(tickClock, 15000);
+  window.setInterval(pushEntry, TICK_MS);
+})();
+</script>
+</body>
+</html>
